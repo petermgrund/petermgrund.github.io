@@ -227,7 +227,6 @@ GEM
       jekyll-feed (~> 0.9)
       jekyll-seo-tag (~> 2.1)
     minitest (5.21.2)
-    mutex_m (0.2.0)
     net-http (0.9.1)
       uri (>= 0.11.1)
     nokogiri (1.19.4)
@@ -283,7 +282,7 @@ DEPENDENCIES
   webrick (~> 1.8)
 
 RUBY VERSION
-   ruby 3.0.6p216
+   ruby 3.3.13p207
 
 BUNDLED WITH
    2.5.5
